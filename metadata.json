@@ -1,0 +1,8 @@
+{
+  "name": "PixelCipher",
+  "description": "Hide and reveal encrypted messages inside PNG images using client-side least-significant-bit steganography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
